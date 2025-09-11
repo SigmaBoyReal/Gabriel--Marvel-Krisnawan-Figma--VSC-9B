@@ -1,0 +1,262 @@
+.desktop {
+  background-color: #077e4e;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.desktop .div {
+  background-color: #077e4e;
+  width: 1440px;
+  height: 1024px;
+  position: relative;
+}
+
+.desktop .overlap {
+  position: absolute;
+  width: 1403px;
+  height: 725px;
+  top: 299px;
+  left: 37px;
+}
+
+.desktop .overlap-group {
+  position: absolute;
+  width: 268px;
+  height: 92px;
+  top: 270px;
+  left: 5px;
+  background-image: url(./img/rectangle-2.png);
+  background-size: 100% 100%;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  width: 258px;
+  height: 30px;
+  top: 30px;
+  left: 0;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #5aa482;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .overlap-group-2 {
+  position: absolute;
+  width: 1403px;
+  height: 725px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .image {
+  width: 837px;
+  height: 725px;
+  top: 0;
+  left: 566px;
+  aspect-ratio: 1.15;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  width: 778px;
+  height: 1px;
+  top: 36px;
+  left: 0;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 75px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .rumah-impian-hadir {
+  position: absolute;
+  width: 521px;
+  height: 1px;
+  top: 203px;
+  left: 5px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .span {
+  font-weight: 800;
+}
+
+.desktop .text-wrapper-3 {
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+}
+
+.desktop .img {
+  width: 51px;
+  height: 82px;
+  top: 275px;
+  left: 292px;
+  aspect-ratio: 0.62;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .div-wrapper {
+  position: absolute;
+  width: 131px;
+  height: 61px;
+  top: 49px;
+  left: 1251px;
+  background-image: url(./img/rectangle-1.png);
+  background-size: 100% 100%;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  width: 128px;
+  height: 1px;
+  top: 29px;
+  left: 3px;
+  font-family: "Hammersmith One-Regular", Helvetica;
+  font-weight: 400;
+  color: #5aa482;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .navbar {
+  position: absolute;
+  width: 544px;
+  height: 1px;
+  top: 78px;
+  left: 488px;
+}
+
+.desktop .text-wrapper-5 {
+  width: 168px;
+  left: 0;
+  font-family: "Hammersmith One-Regular", Helvetica;
+  position: absolute;
+  height: 1px;
+  top: 0;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-6 {
+  width: 190px;
+  left: 137px;
+  font-family: "Instrument Sans-Regular", Helvetica;
+  position: absolute;
+  height: 1px;
+  top: 0;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-7 {
+  width: 131px;
+  left: 285px;
+  font-family: "Instrument Sans-Regular", Helvetica;
+  position: absolute;
+  height: 1px;
+  top: 0;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-8 {
+  width: 165px;
+  left: 379px;
+  font-family: "Instrument Sans-Regular", Helvetica;
+  position: absolute;
+  height: 1px;
+  top: 0;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .overlap-2 {
+  position: absolute;
+  width: 250px;
+  height: 70px;
+  top: 39px;
+  left: 42px;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  width: 190px;
+  height: 1px;
+  top: 39px;
+  left: 60px;
+  font-family: "Hammersmith One-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .image-2 {
+  width: 62px;
+  height: 70px;
+  top: 0;
+  left: 0;
+  aspect-ratio: 0.89;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  width: 143px;
+  height: 1px;
+  top: 78px;
+  left: 1070px;
+  font-family: "Hammersmith One-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
